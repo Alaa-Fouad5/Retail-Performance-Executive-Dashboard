@@ -161,7 +161,8 @@ Retail-Performance-Executive-Dashboard/
 │   └── Power Query.png
 └── README.md
 ```
-
+> **Download the Power BI File (`.pbix`):** Due to GitHub's 25MB file size limit, the interactive dashboard file is hosted in the [Releases (`v1.0`)]
+> (https://github.com/Alaa-Fouad5/Retail-Performance-Executive-Dashboard/releases/latest) section.
 ---
 
 ## Tools & Stack
